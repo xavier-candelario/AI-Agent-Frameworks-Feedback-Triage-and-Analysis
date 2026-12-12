@@ -15,7 +15,7 @@ Python scripts organize reported problems into consistent categories, helping id
 
 ## Built With
 
-<img src="built-with.png" alt="Built with Python, GitHub REST API, and JSON" width="500">
+<img src="built-with.png.png" alt="Built with Python, GitHub REST API, and JSON" width="500">
 
 ## Methodology
 
