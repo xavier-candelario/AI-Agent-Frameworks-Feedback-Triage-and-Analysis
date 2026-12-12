@@ -15,11 +15,7 @@ Python scripts organize reported problems into consistent categories, helping id
 
 ## Built With
 
-<p>
-  <img src="https://img.shields.io/badge/Python-EAF2F8?style=flat-square&logo=python&logoColor=3776AB" alt="Python" height="28">
-  <img src="https://img.shields.io/badge/GitHub_REST_API-333333?style=flat-square&logo=github&logoColor=white" alt="GitHub REST API" height="28">
-  <img src="https://img.shields.io/badge/JSON-E5E5E5?style=flat-square&logo=json&logoColor=333333" alt="JSON" height="28">
-</p>
+<img src="built-with.png" alt="Built with Python, GitHub REST API, and JSON" width="500">
 
 ## Methodology
 
